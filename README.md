@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/smart-router-gre)](https://m8ven.ai/mcp/apumiaaifund/smart-router-gre?s=readme)
+
 [![CI Verification](https://github.com/apumiaaifund/smart-router-gre-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/apumiaaifund/smart-router-gre-demo/actions/workflows/ci.yml)
 
 <p align="center"><img src="assets/logo.svg" alt="logo" width="400"></p>
