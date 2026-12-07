@@ -15,8 +15,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - run: mkdir -p _site && cp -f index.html app.html README.md LICENSE _site/ 2>/dev/null || true
+      - uses: actions/upload-pages-artifact@v4
         with:
-          path: '.'
+          path: "_site"
       - id: deployment
         uses: actions/deploy-pages@v4
